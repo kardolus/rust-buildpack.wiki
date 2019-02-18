@@ -4,6 +4,7 @@
 # Questions
 - Does the shim work for non-bionic stacks?
 - Is it mandatory to have the vendor directory? What is its purpose?
+- How can I create a short feedback loop in which I test `RunLifecycleDetect()` 
 
 # Currently stuck here
 ```
