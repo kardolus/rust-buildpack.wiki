@@ -3,6 +3,7 @@
 
 # Questions
 - Does the shim work for non-bionic stacks?
+- Is it mandatory to have the vendor directory? What is its purpose?
 
 # Currently stuck here
 ```
