@@ -1,5 +1,5 @@
 # TODO 
-- Push a simple app.
+- Create the buildpack and push a simple app (PWS doesn't allow creating buildpacks)
 
 # Questions
 - Does the shim work for non-bionic stacks?
